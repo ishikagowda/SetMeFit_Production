@@ -32,6 +32,8 @@ dependencies:
     sdk: flutter
   health: ^14.0.0
   permission_handler: ^11.3.1
+  local_auth: ^3.0.2
+  flutter_secure_storage: ^11.2.0
   flutter_gen_runner: ^5.0.0
   build_runner: ^2.4.0
   flutter_riverpod: ^2.5.1
@@ -53,7 +55,6 @@ dependencies:
   lucide_icons: ^0.257.0
   flutter_staggered_animations: ^1.1.1
   path_provider: ^2.1.1
-  video_player: ^2.8.1
   geolocator: ^10.1.0
   audioplayers: ^6.8.1
   lottie: ^2.7.0
@@ -65,6 +66,7 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
   flutter_launcher_icons: "^0.14.4"
+  flutter_lints: ^5.0.0
 
 flutter_icons:
   android: true
@@ -115,15 +117,8 @@ flutter:
     - assets/images/goal_lose.png
     - assets/images/goal_muscle.png
     - assets/images/zen_bg.png
-    - assets/videos/vitals.mp4
-    - assets/videos/workout.mp4
-    - assets/videos/step2.mp4
-    - assets/videos/sports.mp4
-    - assets/videos/sugarlevel.mp4
-    - assets/videos/gastric.mp4
-    - assets/videos/diet_bg.mp4
-    - assets/videos/wellbeing_bg.mp4
-    - assets/videos/tongue.mp4
+    - assets/images/zain_mascot.png
+    - assets/images/onboarding/
     - assets/audio/calm_zen_bg.mp3
     - assets/weight_lossgirls.png
     - assets/muscle_buildgirls.png
@@ -169,6 +164,7 @@ flutter:
     - assets/injury_wrist_boys.png
     - assets/injury_knee_boys.png
     - assets/tongue_placeholder.png
+    - assets/images/health_wheel.png
 
 
 
@@ -176,6 +172,7 @@ flutter:
   # included with your application, so that you can use the icons in
   # the material Icons class.
   uses-material-design: true
+
 
   # To add assets to your application, add an assets section, like this:
   # assets:
